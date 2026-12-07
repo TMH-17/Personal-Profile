@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Company Overview</title>
+</head>
+<body>
+  <header>
+    <h1>Company Overview</h1>
+    <button type="button" onclick="login()">Login</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Us</h2>
+      <p>We build reliable tools for small teams.</p>
+      <img src="team.jpg" alt="Product and customer support team gathered in the studio">
+    </section>
+
+    <section>
+      <h2>Services</h2>
+      <p>Learn how we support growing businesses.</p>
+      <a href="/services">View our services</a>
+    </section>
+
+    <section>
+      <h2>Request Information</h2>
+      <form action="/contact" method="post">
+        <div>
+          <label for="full-name">Name</label>
+          <input id="full-name" type="text" name="name" autocomplete="name">
+        </div>
+        <button type="submit">Send request</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
